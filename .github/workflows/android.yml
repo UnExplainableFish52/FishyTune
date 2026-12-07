@@ -1,0 +1,29 @@
+name: Android debug build
+
+on:
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+jobs:
+  build:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          submodules: recursive
+
+      - uses: actions/setup-java@v4
+        with:
+          java-version: '21'
+          distribution: temurin
+          cache: gradle
+
+      - name: Assemble debug APK
+        run: ./gradlew :app:assembleDebug -PreleaseType=CI
+
+      - uses: actions/upload-artifact@v4
+        with:
+          name: FishyTune-debug
+          path: app/build/outputs/apk/debug/*.apk

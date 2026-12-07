@@ -1,0 +1,1 @@
+Fishy Tune is a lightweight Android music player for your local collection. Choose your music folders and browse your songs, playlists, and folders. Built with Media3 and Material 3.
