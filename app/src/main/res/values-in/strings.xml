@@ -185,7 +185,7 @@
     <string name="spk_encoding_aac_lc">AAC-LC</string>
     <string name="spk_encoding_aac_he_v1">HE-AAC v1</string>
     <string name="spk_encoding_aac_he_v2">HE-AAC v2</string>
-    <string name="open_in_gramophone">Buka di Fishy Tune</string>
+    <string name="open_in_gramophone">Buka di FishyTune</string>
     <string name="device_type_usb_device">Perangkat USB</string>
     <string name="device_type_ble_headset">Headset Bluetooth LE</string>
     <string name="settings_trim_lyrics_summary">Spasi sebelum huruf pertama atau setelah akhir baris lirik mungkin memiliki nilai artistik. Jika Anda tidak setuju, Anda dapat mengaktifkan tombol ini untuk menghapus spasi tersebut secara otomatis.</string>
@@ -271,7 +271,7 @@
     <string name="device_type_ble_broadcast">Siaran Bluetooth LE</string>
     <string name="cannot_play_file">Tidak dapat memutar berkas ini</string>
     <string name="oh_no">Oh tidak!</string>
-    <string name="gramophone_crashed_explainer2">Fishy Tune mengalami kerusakan :(\n\nHarap kirimkan laporan bug kepada saya agar masalah seperti yang menyebabkan kerusakan ini dapat diperbaiki!\n\nSetiap situasi seunik musik, tanpa bantuan Anda, bug ini kemungkinan besar <b>TIDAK</b> akan diperbaiki!</string>
+    <string name="gramophone_crashed_explainer2">FishyTune mengalami kerusakan :(\n\nHarap kirimkan laporan bug kepada saya agar masalah seperti yang menyebabkan kerusakan ini dapat diperbaiki!\n\nSetiap situasi seunik musik, tanpa bantuan Anda, bug ini kemungkinan besar <b>TIDAK</b> akan diperbaiki!</string>
     <string name="send_email">Kirim email</string>
     <string name="send_email_manually">Harap kirim log ke [nift4dev@gmail.com](mailto:nift4dev@gmail.com) - tidak dapat menemukan aplikasi email</string>
     <string name="failed_to_parse_lyric">Gagal menguraikan lirik</string>
@@ -382,7 +382,7 @@
     <string name="spk_encoding_unknown">Format tidak diketahui %s</string>
     <string name="spk_encoding_unknown_d">Format tidak diketahui %d</string>
     <string name="crash_report">Laporan kerusakan</string>
-    <string name="what_were_you_doing">Apa yang sedang Anda lakukan di Fishy Tune saat kerusakan ini terjadi? Harap tambahkan detail sebanyak mungkin untuk meningkatkan kemungkinan saya dapat memperbaiki masalah ini.\n\nHarap diperhatikan bahwa bahasa Inggris lebih diutamakan untuk laporan bug, tetapi saya akan mencoba menggunakan terjemahan mesin jika Anda mengirim laporan bug dalam bahasa lain.</string>
+    <string name="what_were_you_doing">Apa yang sedang Anda lakukan di FishyTune saat kerusakan ini terjadi? Harap tambahkan detail sebanyak mungkin untuk meningkatkan kemungkinan saya dapat memperbaiki masalah ini.\n\nHarap diperhatikan bahwa bahasa Inggris lebih diutamakan untuk laporan bug, tetapi saya akan mencoba menggunakan terjemahan mesin jika Anda mengirim laporan bug dalam bahasa lain.</string>
     <string name="email_clipboard">Alamat email dan teks disalin ke papan klip</string>
     <string name="settings_export_logs">Ekspor log aplikasi</string>
     <string name="settings_audio_quality_info">Info kualitas audio</string>

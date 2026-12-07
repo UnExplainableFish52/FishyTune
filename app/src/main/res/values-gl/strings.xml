@@ -264,7 +264,7 @@
     <string name="device_type_line_digital">Liña dixital</string>
     <string name="device_type_ble_speaker">Altofalante Bluetooth LE</string>
     <string name="device_type_ble_broadcast">Emisión Bluetooth LE</string>
-    <string name="open_in_gramophone">Abrir con Fishy Tune</string>
+    <string name="open_in_gramophone">Abrir con FishyTune</string>
     <string name="settings_content_based_color_summary">Activar creación da cor en función do álbum</string>
     <string name="settings_content_based_color">Cores en función do contido</string>
     <string name="settings_package_type">Tipo de paquete</string>
@@ -375,8 +375,8 @@
     <string name="email_clipboard">Copiáronse o enderezo de correo e texto ao portapapeis</string>
     <string name="settings_export_logs">Exportar rexistro da app</string>
     <string name="crash_report">Informe do fallo</string>
-    <string name="what_were_you_doing">Que estabas a facer en Fishy Tune cando xurdiu o problema? Por favor, engade cantos detalles sexan posibles para aumentar as posibilidades de que o solucione.\n\nTen en conta que o idioma Inglés é o preferido para informar sobre as incidencias, pero intentaremos traducilo se o envías noutro idioma.</string>
-    <string name="gramophone_crashed_explainer2">Fishy Tune fallou :(\n\nPor favor envíame un informe coa incidencia para que poida arranxar o problema!\n\nCada situación é única, como a música, sen a túa axuda é probable que este problema <b>NON</b> se solucione!</string>
+    <string name="what_were_you_doing">Que estabas a facer en FishyTune cando xurdiu o problema? Por favor, engade cantos detalles sexan posibles para aumentar as posibilidades de que o solucione.\n\nTen en conta que o idioma Inglés é o preferido para informar sobre as incidencias, pero intentaremos traducilo se o envías noutro idioma.</string>
+    <string name="gramophone_crashed_explainer2">FishyTune fallou :(\n\nPor favor envíame un informe coa incidencia para que poida arranxar o problema!\n\nCada situación é única, como a música, sen a túa axuda é probable que este problema <b>NON</b> se solucione!</string>
     <string name="settings_audio_quality_info">Info da calidade do audio</string>
     <string name="settings_audio_quality_info_summary">Mostra info sobre o formato/calidade na pantalla de reprodución</string>
     <string name="spk_encoding_pcm_24bit_offload">24-bit (8.24) PCM offload</string>

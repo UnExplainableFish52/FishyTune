@@ -21,11 +21,14 @@ import android.os.Bundle
 import android.view.LayoutInflater
 import android.view.View
 import android.view.ViewGroup
+import android.widget.Toast
 import androidx.lifecycle.lifecycleScope
 import androidx.media3.common.MediaItem
+import androidx.media3.common.Player
 import com.google.android.material.appbar.AppBarLayout
 import com.google.android.material.appbar.CollapsingToolbarLayout
 import com.google.android.material.appbar.MaterialToolbar
+import com.google.android.material.floatingactionbutton.FloatingActionButton
 import kotlinx.coroutines.CoroutineScope
 import kotlinx.coroutines.Dispatchers
 import kotlinx.coroutines.flow.Flow
@@ -36,11 +39,14 @@ import kotlinx.coroutines.plus
 import kotlinx.coroutines.withContext
 import org.akanework.gramophone.R
 import org.akanework.gramophone.logic.enableEdgeToEdgePaddingListener
+import org.akanework.gramophone.logic.playQueueShuffled
+import org.akanework.gramophone.logic.setMediaItemsWithTitle
 import org.akanework.gramophone.logic.ui.MyRecyclerView
 import org.akanework.gramophone.logic.utils.flows.PauseManagingSharedFlow.Companion.sharePauseableIn
 import org.akanework.gramophone.logic.utils.flows.provideReplayCacheInvalidationManager
 import org.akanework.gramophone.ui.adapters.SongAdapter
 import org.akanework.gramophone.ui.adapters.Sorter
+import org.akanework.gramophone.ui.components.bindShuffleButton
 import uk.akane.libphonograph.dynamicitem.Favorite
 import uk.akane.libphonograph.dynamicitem.RecentlyAdded
 import uk.akane.libphonograph.items.Playlist
@@ -179,6 +185,36 @@ class GeneralSubFragment : BaseFragment(true) {
                 rawOrderExposed = rawOrderExposed,
                 isSubFragment = itemType
             )
+
+        if (itemType == R.id.playlist) {
+            val shuffleButton = rootView.findViewById<FloatingActionButton>(R.id.floating_shuffle)
+            shuffleButton.bindShuffleButton(mainActivity, R.string.shuffle_playlist)
+            shuffleButton.visibility = View.VISIBLE
+            shuffleButton.setOnClickListener {
+                val player = mainActivity.getPlayer() ?: return@setOnClickListener
+                val songs = songAdapter.getSongList()
+                if (songs.isEmpty()) {
+                    Toast.makeText(requireContext(), R.string.playlist_empty, Toast.LENGTH_SHORT).show()
+                    return@setOnClickListener
+                }
+                if (player.mediaItemCount == songs.size && songs.indices.all { index ->
+                        player.getMediaItemAt(index).mediaId == songs[index].mediaId
+                    }) {
+                    player.playQueueShuffled()
+                    return@setOnClickListener
+                }
+                player.setMediaItemsWithTitle(
+                    songs,
+                    position = songs.indices.random(),
+                    title = collapsingToolbarLayout.title?.toString()?.takeIf { it.isNotBlank() }
+                        ?: getString(R.string.category_playlists),
+                    shuffleEnabled = true,
+                    repeatMode = Player.REPEAT_MODE_OFF,
+                )
+                player.prepare()
+                player.play()
+            }
+        }
 
         recyclerView.enableEdgeToEdgePaddingListener()
         recyclerView.setAppBar(appBarLayout)

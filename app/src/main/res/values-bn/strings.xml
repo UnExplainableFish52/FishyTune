@@ -186,7 +186,7 @@
     <string name="offload_enabled_if_gapless">চালু (যদি গ্যাপলেস প্লেব্যাক সম্ভব হয়)</string>
     <string name="disabled">বন্ধ</string>
     <string name="timer_expiry">স্লিপ টাইমারটি %s-এ মিউজিককে সাময়িকভাবে বন্ধ করবে</string>
-    <string name="open_in_gramophone">Fishy Tune-এ খুলুন</string>
+    <string name="open_in_gramophone">FishyTune-এ খুলুন</string>
     <string name="playlist_name">প্লেলিস্ট এর নাম</string>
     <string name="rename">নাম পরিবর্তন</string>
     <string name="rename_failed_playlist">%s প্লেলিস্টের নাম পরিবর্তন ব্যর্থ হয়েছে</string>
@@ -290,7 +290,7 @@
     <string name="device_type_ble_broadcast">Bluetooth LE ব্রডকাস্ট</string>
     <string name="cannot_play_file">এই ফাইলটি বাজানো যাচ্ছে না</string>
     <string name="bitrate_format">%1$d kbps</string>
-    <string name="gramophone_crashed_explainer2">Fishy Tune ক্র্যাশ হয়ে গেছে :(\n\nদয়া করে একটি বাগ রিপোর্ট পাঠাও যাতে এই সমস্যা ঠিক করা যায়!\n\nপ্রতিটি পরিস্থিতি আলাদা — তোমার সাহায্য ছাড়া এই বাগ <b>ঠিক নাও হতে পারে</b>!</string>
+    <string name="gramophone_crashed_explainer2">FishyTune ক্র্যাশ হয়ে গেছে :(\n\nদয়া করে একটি বাগ রিপোর্ট পাঠাও যাতে এই সমস্যা ঠিক করা যায়!\n\nপ্রতিটি পরিস্থিতি আলাদা — তোমার সাহায্য ছাড়া এই বাগ <b>ঠিক নাও হতে পারে</b>!</string>
     <string name="send_email">ইমেইল পাঠাও</string>
     <string name="send_email_manually">nift4dev@gmail.com-এ লগ পাঠাও — মেইল অ্যাপ পাওয়া যাচ্ছে না</string>
     <string name="spk_encoding_aac_eld">AAC-ELD</string>

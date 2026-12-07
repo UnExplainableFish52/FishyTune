@@ -147,12 +147,12 @@
     <style name="Impl.Night.Theme.Splash" parent="Base.Night.Theme.Splash" />
 
     <style name="PreV31Day.Theme.Splash" parent="Impl.Day.Theme.Splash">
-        <item name="windowSplashScreenAnimatedIcon">@drawable/ic_splash_foreground</item>
+        <item name="windowSplashScreenAnimatedIcon">@drawable/ic_launcher_foreground</item>
         <item name="windowSplashScreenIconBackgroundColor">@color/ic_launcher_background</item>
     </style>
 
     <style name="PreV31Night.Theme.Splash" parent="Impl.Night.Theme.Splash">
-        <item name="windowSplashScreenAnimatedIcon">@drawable/ic_splash_foreground</item>
+        <item name="windowSplashScreenAnimatedIcon">@drawable/ic_launcher_foreground</item>
         <item name="windowSplashScreenIconBackgroundColor">@color/ic_launcher_background</item>
     </style>
 
@@ -179,4 +179,9 @@
         <item name="android:colorBackground">?attr/colorSurface</item>
         <item name="android:layout" tools:ignore="PrivateResource">@layout/m3_alert_dialog</item>
     </style>
+    <style name="FishyTuneShuffleShape">
+        <item name="cornerFamily">rounded</item>
+        <item name="cornerSize">50%</item>
+    </style>
+
 </resources>

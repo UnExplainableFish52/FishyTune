@@ -297,14 +297,9 @@ class PlaylistAdapter(
         playlistAdapter: PlaylistAdapter
     ) : BaseDecorAdapter<PlaylistAdapter>(playlistAdapter, R.plurals.items) {
 
-        override fun onBindViewHolder(
-            holder: ViewHolder,
-            position: Int,
-            payloads: List<Any?>
-        ) {
-            super.onBindViewHolder(holder, position, payloads)
-            holder.createPlaylist.visibility = View.VISIBLE
-            holder.createPlaylist.setOnClickListener { _ ->
+        override fun onBindViewHolder(holder: ViewHolder, position: Int) {
+            super.onBindViewHolder(holder, position)
+            holder.bindAddAction(R.string.create_playlist) {
                 playlistNameDialog(context, R.string.create_playlist, "",
                     { ItemManipulator.getDefaultPlaylistFile(it) }) { path ->
                     ioScope.launch {
@@ -329,11 +324,6 @@ class PlaylistAdapter(
             }
         }
 
-        override fun onViewRecycled(holder: ViewHolder) {
-            holder.createPlaylist.visibility = View.GONE
-            holder.createPlaylist.setOnClickListener(null)
-            super.onViewRecycled(holder)
-        }
     }
 
     object StorePlaylistHelper : StoreItemHelper<Playlist>()

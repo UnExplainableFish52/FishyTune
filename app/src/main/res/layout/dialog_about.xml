@@ -15,7 +15,7 @@
         style="@style/Widget.Material3.CardView.Filled"
         android:layout_width="wrap_content"
         android:layout_height="wrap_content"
-        app:cardBackgroundColor="?attr/colorSecondaryContainer"
+        app:cardBackgroundColor="@color/ic_launcher_background"
         app:cardCornerRadius="128dp">
 
         <ImageView
@@ -23,8 +23,7 @@
             android:layout_height="52dp"
             android:importantForAccessibility="no"
             android:scaleType="fitCenter"
-            app:srcCompat="@drawable/ic_launcher_foreground"
-            app:tint="?attr/colorOnSecondaryContainer" />
+            app:srcCompat="@drawable/fishytune_mark" />
 
     </com.google.android.material.card.MaterialCardView>
 

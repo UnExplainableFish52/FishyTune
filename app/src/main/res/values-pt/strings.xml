@@ -203,7 +203,7 @@
     <string name="spk_encoding_amr_wb_plus">AMR-WB+</string>
     <string name="spk_encoding_unknown">Formato Desconhecido %s</string>
     <string name="spk_encoding_unknown_d">Formato Desconhecido %d</string>
-    <string name="what_were_you_doing">O que fez no Fishy Tune quando este crash ocorreu? Adicione o máximo de pormenores possível para aumentar as chances de eu conseguir corrigir o problema.\n\nObserve que o inglês é o idioma preferencial para relatórios de bugs, mas tentarei traduzir se enviar relatórios em outro idioma.</string>
+    <string name="what_were_you_doing">O que fez no FishyTune quando este crash ocorreu? Adicione o máximo de pormenores possível para aumentar as chances de eu conseguir corrigir o problema.\n\nObserve que o inglês é o idioma preferencial para relatórios de bugs, mas tentarei traduzir se enviar relatórios em outro idioma.</string>
     <string name="dialog_bitrate">Bitrate</string>
     <string name="delete_really">Realmente deseja apagar “%s”? Esta ação não pode ser desfeita.</string>
     <string name="spk_channel_out_mono">Mono</string>
@@ -244,9 +244,9 @@
     <string name="device_type_usb_device">Dispositivo USB</string>
     <string name="device_type_dock_analog">Dock Analógico</string>
     <string name="device_type_aux_line">Entrada auxiliar</string>
-    <string name="open_in_gramophone">Abrir no Fishy Tune</string>
+    <string name="open_in_gramophone">Abrir no FishyTune</string>
     <string name="settings_trim_lyrics_summary">Os espaços antes da primeira letra ou depois do fim de uma linha da letra podem ter valor artístico. Se discorda, pode ativar esta opção para remover estes espaços automaticamente.</string>
-    <string name="gramophone_crashed_explainer2">O Fishy Tune crashou :(\n\nEnvie-me um relatório de erro para que problemas como o que levou a este crash possam ser corrigidos!\n\nCada situação é tão única quanto música e, sem a sua ajuda, é provável que este bug <b>NÃO</b> seja corrigido!</string>
+    <string name="gramophone_crashed_explainer2">O FishyTune crashou :(\n\nEnvie-me um relatório de erro para que problemas como o que levou a este crash possam ser corrigidos!\n\nCada situação é tão única quanto música e, sem a sua ajuda, é provável que este bug <b>NÃO</b> seja corrigido!</string>
     <string name="crash_report">Relatório de crash</string>
     <string name="email_clipboard">E-mail e texto copiados para a área de transferência</string>
     <string name="settings_export_logs">Exportar registo da app</string>

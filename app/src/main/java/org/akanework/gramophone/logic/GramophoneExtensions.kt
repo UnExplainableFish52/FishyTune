@@ -121,6 +121,13 @@ fun Player.playOrPause() {
     }
 }
 
+fun Player.playQueueShuffled() {
+    shuffleModeEnabled = true
+    if (playbackState == Player.STATE_IDLE) prepare()
+    if (playbackState == Player.STATE_ENDED) seekToDefaultPosition()
+    play()
+}
+
 fun MediaItem.getFile(): File? {
     return mediaMetadata.extras?.getString(EXTRA_FILE)?.let { File(it) }
 }

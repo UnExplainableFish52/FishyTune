@@ -299,7 +299,7 @@
     <string name="device_type_bluetooth_a2dp">Bluetooth A2DP</string>
     <string name="device_type_ble_headset">Гарнитура Bluetooth LE</string>
     <string name="device_type_hdmi_arc">HDMI Реверсивный аудиоканал</string>
-    <string name="open_in_gramophone">Открыть в Fishy Tune</string>
+    <string name="open_in_gramophone">Открыть в FishyTune</string>
     <string name="crash_report">Отчёт о сбое</string>
     <string name="email_clipboard">Адрес электронной почты скопирован в буфер обмена</string>
     <string name="settings_export_logs">Экспорт логов программы</string>
@@ -370,7 +370,7 @@
     <string name="device_type_aux_line">линия AUX</string>
     <string name="settings_trim_lyrics_summary">Иногда пробелы в начале или в конце строки — это художественный приём автора. Но если вам это не нравится, просто включите эту опцию, и лишние пробелы будут удаляться автоматически.</string>
     <string name="settings_lyrics_no_animation">Отключить анимации</string>
-    <string name="gramophone_crashed_explainer2">В работе Fishy Tune произошёл сбой :(\n\nПожалуйста, отправьте отчёт об ошибке, чтобы неполадки, подобные тем, что привели к этому сбою, можно было исправить!\n\nКаждая ситуация уникальна, словно музыка, и без вашей помощи, весьма вероятно, эта ошибка <b>НЕ</b> будет устранена!</string>
+    <string name="gramophone_crashed_explainer2">В работе FishyTune произошёл сбой :(\n\nПожалуйста, отправьте отчёт об ошибке, чтобы неполадки, подобные тем, что привели к этому сбою, можно было исправить!\n\nКаждая ситуация уникальна, словно музыка, и без вашей помощи, весьма вероятно, эта ошибка <b>НЕ</b> будет устранена!</string>
     <string name="send_email_manually">Пожалуйста отправьте лог файл по адресу nift4dev@gmail.com - не могу найти почтовую программу</string>
     <string name="spk_encoding_iec61937">IEC 61937</string>
     <string name="spk_encoding_aptx">aptX</string>
@@ -392,7 +392,7 @@
     <string name="spk_encoding_aac_latm_he_v1">HE-AAC v1 в LATM</string>
     <string name="spk_encoding_mpegh_sub_bl_l4">MPEG-H Базовый профиль L4</string>
     <string name="spk_encoding_mpegh_sub_lc_l3">MPEG-H Низкая сложность L3</string>
-    <string name="what_were_you_doing">Что вы делали в Fishy Tune, когда произошёл этот сбой? Пожалуйста, добавьте как можно больше деталей, чтобы увеличить шансы на то, что я смогу решить проблему.\n\nОбратите внимание, что для отчётов об ошибках предпочтителен английский язык, но я постараюсь использовать машинный перевод, если вы отправите отчёты на другом языке.</string>
+    <string name="what_were_you_doing">Что вы делали в FishyTune, когда произошёл этот сбой? Пожалуйста, добавьте как можно больше деталей, чтобы увеличить шансы на то, что я смогу решить проблему.\n\nОбратите внимание, что для отчётов об ошибках предпочтителен английский язык, но я постараюсь использовать машинный перевод, если вы отправите отчёты на другом языке.</string>
     <string name="settings_translation_auto_word">Автоматически анимировать переводы</string>
     <string name="refreshing_wait">Обновление, пожалуйста, подождите…</string>
     <string name="still_refreshing">Обновление, шаг %1$d/%2$d: %3$s</string>

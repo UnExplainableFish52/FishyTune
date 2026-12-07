@@ -254,7 +254,7 @@
     <string name="discard_changes_msg">هل تريد حقاً أن تتجاهل تغيراتك لقائمة التشغيل \"%s\"؟</string>
     <string name="home_menu_quick_refresh">إعادة تحميل سريعة</string>
     <string name="device_type_usb_device">جهاز USB</string>
-    <string name="open_in_gramophone">فتح في Fishy Tune</string>
+    <string name="open_in_gramophone">فتح في FishyTune</string>
     <string name="cannot_find_file">لا يمكن العثور على هذا الملف</string>
     <string name="enter_msg_for_dev_here">أرسل رسالة إلى المطور هنا</string>
     <string name="spk_channel_out_low_frequency">منخفض التردد</string>

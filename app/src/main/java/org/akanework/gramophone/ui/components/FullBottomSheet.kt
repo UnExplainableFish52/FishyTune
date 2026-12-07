@@ -1540,10 +1540,10 @@ class FullBottomSheet
                         wrappedContext ?: context,
                         R.drawable.play_anim
                     )
-                bottomSheetFullControllerButton.background =
-                    AppCompatResources.getDrawable(context, R.drawable.bg_play_anim)
                 bottomSheetFullControllerButton.icon.startAnimation()
-                bottomSheetFullControllerButton.background.startAnimation()
+                val description = context.getString(R.string.pause_playback)
+                bottomSheetFullControllerButton.contentDescription = description
+                TooltipCompat.setTooltipText(bottomSheetFullControllerButton, description)
                 bottomSheetFullControllerButton.setTag(R.id.play_next, 1)
             }
             if (!isUserTracking) {
@@ -1561,10 +1561,10 @@ class FullBottomSheet
                         wrappedContext ?: context,
                         R.drawable.pause_anim
                     )
-                bottomSheetFullControllerButton.background =
-                    AppCompatResources.getDrawable(context, R.drawable.bg_pause_anim)
                 bottomSheetFullControllerButton.icon.startAnimation()
-                bottomSheetFullControllerButton.background.startAnimation()
+                val description = context.getString(R.string.play)
+                bottomSheetFullControllerButton.contentDescription = description
+                TooltipCompat.setTooltipText(bottomSheetFullControllerButton, description)
                 bottomSheetFullControllerButton.setTag(R.id.play_next, 2)
                 bottomSheetFullCover.stopRotation()
             }

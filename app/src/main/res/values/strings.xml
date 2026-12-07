@@ -10,9 +10,9 @@
     <!-- Translatable -->
     <eat-comment />
 
-    <string name="app_name" translatable="false">Fishy Tune</string>
+    <string name="app_name" translatable="false">FishyTune</string>
     <string name="fishy_tune_description">A lightweight Android music player for your local collection.</string>
-    <string name="fishy_tune_crash_description">Fishy Tune stopped unexpectedly. You can review the log below and report the problem on GitHub.</string>
+    <string name="fishy_tune_crash_description">FishyTune stopped unexpectedly. You can review the log below and report the problem on GitHub.</string>
     <string name="report_on_github">Report on GitHub</string>
     <string name="music_folders">Music folders</string>
     <string name="music_folder_title">Choose your music folder</string>
@@ -21,14 +21,14 @@
     <string name="remove_music_folder">Remove folder</string>
     <string name="remove_music_folder_detail">Remove %1$s from your library? The files will stay on your device.</string>
     <string name="music_access_title">Allow music access</string>
-    <string name="music_access_description">Android requires audio access for playback. Fishy Tune uses only the folders you select for its library.</string>
+    <string name="music_access_description">Android requires audio access for playback. FishyTune uses only the folders you select for its library.</string>
     <string name="music_access_settings">Allow music and audio access in Android Settings to load your selected folders.</string>
     <string name="allow_music_access">Allow access</string>
     <string name="unsupported_music_folder">Choose a folder in internal storage or on an SD card.</string>
     <string name="fishy_tune_repository_url" translatable="false">https://github.com/UnExplainableFish52/FishyTune</string>
     <string name="upstream_project">Upstream project</string>
     <string name="upstream_gramophone" translatable="false">Gramophone</string>
-    <string name="upstream_attribution">Fishy Tune is a fork of Gramophone by FoedusProgramme. The original work is credited to AkaneTan, nift4, and the Gramophone contributors.</string>
+    <string name="upstream_attribution">FishyTune is a fork of Gramophone by FoedusProgramme. The original work is credited to AkaneTan, nift4, and the Gramophone contributors.</string>
     <!-- Menu item in home screen -->
     <string name="home_menu_search">Search</string>
     <!-- Menu item in home screen -->
@@ -120,12 +120,16 @@
     <string name="details">Details</string>
     <!-- Tooltip of shuffle clickable toggle button -->
     <string name="shuffle">Shuffle</string>
+    <string name="pause_playback">Pause</string>
+    <string name="shuffle_queue">Shuffle queue</string>
+    <string name="shuffle_playlist">Shuffle playlist</string>
+    <string name="shuffle_empty_queue">Add a song to the queue to shuffle it.</string>
     <!-- Tooltip of repeat mode 3-state clickable toggle button -->
     <string name="repeat_mode">Repeat mode</string>
     <!-- Used in place of the playlist if the playlist can't be found unexpectedly -->
     <string name="unknown_playlist">Unknown playlist</string>
     <string name="gramophone_crashed" translatable="false">Crash log</string>
-    <string name="crash_gramophone_version" translatable="false">Fishy Tune version</string>
+    <string name="crash_gramophone_version" translatable="false">FishyTune version</string>
     <string name="crash_phone_model" translatable="false">Model</string>
     <string name="crash_phone_brand" translatable="false">Brand</string>
     <string name="crash_sdk_level" translatable="false">SDK Level</string>
@@ -709,7 +713,7 @@
     playback path of active playback. -->
     <string name="device_type_ble_broadcast">Bluetooth LE Broadcast</string>
     <!-- Shown in audio file preview to move from preview which is a simple dialog, to full app -->
-    <string name="open_in_gramophone">Open in Fishy Tune</string>
+    <string name="open_in_gramophone">Open in FishyTune</string>
     <!-- Settings toggle in lyrics UI to remove spaces at start and end of text. Subtext -->
     <string name="settings_trim_lyrics_summary">Spaces before the first letter or after the end of a lyric line may have artistic value. If you disagree, you can turn on this toggle to remove these spaces automatically.</string>
     <!-- Error message if file can't be played for any reason -->
@@ -725,13 +729,13 @@
     <!-- Showing the song's bit rate in detail UI if it can't be determined -->
     <string name="bitrate_unknown">Unknown bitrate</string>
     <!-- Explainer in dialog when user clicks "Package type" field in about screen -->
-    <string name="package_type_explainer">Release identifies an official Fishy Tune build distributed on GitHub. SelfBuilt identifies a build made from source. CI identifies an automated build.</string>
+    <string name="package_type_explainer">Release identifies an official FishyTune build distributed on GitHub. SelfBuilt identifies a build made from source. CI identifies an automated build.</string>
     <!-- Row in about screen which will show open source licenses of Gramophone and other libraries when clicked -->
     <string name="settings_open_source_licenses">Open source licenses</string>
     <!-- Title of crash report screen -->
     <string name="oh_no">Oh no!</string>
     <!-- Explainer of crash report screen -->
-    <string name="gramophone_crashed_explainer2">Fishy Tune crashed :(\n\nPlease send me a bug report so issues like what lead to this crash can be fixed!\n\nEach situation as unique as music, without your help it is likely this bug will <b>NOT</b> be fixed!</string>
+    <string name="gramophone_crashed_explainer2">FishyTune crashed :(\n\nPlease send me a bug report so issues like what lead to this crash can be fixed!\n\nEach situation as unique as music, without your help it is likely this bug will <b>NOT</b> be fixed!</string>
     <!-- Positive action button in crash report screen -->
     <string name="send_email">Send email</string>
     <!-- Error message if sending crash report failed -->
@@ -1015,7 +1019,7 @@
     <!-- Dialog title in crash reporter screen when user pressed "Send email" and we're asking for details -->
     <string name="crash_report">Crash report</string>
     <!-- Dialog explainer in crash reporter screen when user pressed "Send email" and we're asking for details -->
-    <string name="what_were_you_doing">What were you doing in Fishy Tune when this crash happened? Please add as many details as possible to increase the chances of me being able to fix the problem.\n\nPlease note that English is preferred for bug reports, but I will try to use machine translation if you send bug reports in another language.</string>
+    <string name="what_were_you_doing">What were you doing in FishyTune when this crash happened? Please add as many details as possible to increase the chances of me being able to fix the problem.\n\nPlease note that English is preferred for bug reports, but I will try to use machine translation if you send bug reports in another language.</string>
     <!-- Used if no email program is installed -->
     <string name="email_clipboard">Copied e-mail address and text to clipboard</string>
     <!-- Settings item to create .txt file with app logs, used for diagnosing issues -->

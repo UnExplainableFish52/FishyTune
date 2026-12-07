@@ -4,6 +4,7 @@
 /package.properties
 /.idea
 /.kotlin
+/.fishytune-signing/
 .DS_Store
 /build
 /captures

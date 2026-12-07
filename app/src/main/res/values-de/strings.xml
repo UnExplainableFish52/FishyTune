@@ -235,7 +235,7 @@
     <string name="device_type_dock_analog">Analoges Dock</string>
     <string name="spk_encoding_ac3">AC-3</string>
     <string name="spk_encoding_aac_xhe">xHE-AAC</string>
-    <string name="open_in_gramophone">In Fishy Tune öffnen</string>
+    <string name="open_in_gramophone">In FishyTune öffnen</string>
     <string name="spk_channel_out_mono">Mono</string>
     <string name="spk_channel_out_quad">Quad</string>
     <string name="spk_channel_out_front_left_of_center">Vorne Links von Center</string>
@@ -369,8 +369,8 @@
     <string name="crash_report">Absturzbericht</string>
     <string name="email_clipboard">E-Mail-Adresse und Text wurden in die Zwischenablage kopiert</string>
     <string name="settings_export_logs">App-Protokolle exportieren</string>
-    <string name="gramophone_crashed_explainer2">Fishy Tune ist abgestürzt :(\n\nBitte sende mir einen Fehlerbericht, sodass Probleme wie das, welches diesen Absturz verursacht hat, behoben werden können!\n\nJede Situation ist so einzigartig wie Musik, ohne deine Hilfe ist es wahrscheinlich, das dieser Fehler <b>NICHT</b> behoben wird!</string>
-    <string name="what_were_you_doing">Was hast du in Fishy Tune gemacht, bevor dieser Absturz passiert ist? Bitte erklär es so detailliert wie möglich, um die Chance zu erhöhen, dass ich das Problem beheben kann.\n\nEnglisch ist die bevorzugte Sprache für Fehlerberichte, aber ich werde versuchen, für andere Sprachen Maschinenübersetzung zu benutzen.</string>
+    <string name="gramophone_crashed_explainer2">FishyTune ist abgestürzt :(\n\nBitte sende mir einen Fehlerbericht, sodass Probleme wie das, welches diesen Absturz verursacht hat, behoben werden können!\n\nJede Situation ist so einzigartig wie Musik, ohne deine Hilfe ist es wahrscheinlich, das dieser Fehler <b>NICHT</b> behoben wird!</string>
+    <string name="what_were_you_doing">Was hast du in FishyTune gemacht, bevor dieser Absturz passiert ist? Bitte erklär es so detailliert wie möglich, um die Chance zu erhöhen, dass ich das Problem beheben kann.\n\nEnglisch ist die bevorzugte Sprache für Fehlerberichte, aber ich werde versuchen, für andere Sprachen Maschinenübersetzung zu benutzen.</string>
     <string name="settings_audio_quality_info">Audioqualität anzeigen</string>
     <string name="settings_audio_quality_info_summary">Informationen über Audioformat/-qualität im Player anzeigen</string>
     <string name="delete_failed_playlist">Löschen der Wiedergabeliste fehlgeschlagen: %s</string>

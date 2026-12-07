@@ -269,7 +269,7 @@
     <string name="device_type_line_digital">Línia digital</string>
     <string name="device_type_aux_line">Línia AUX</string>
     <string name="device_type_dock_analog">Acoblador analògic</string>
-    <string name="open_in_gramophone">Obre en el Fishy Tune</string>
+    <string name="open_in_gramophone">Obre en el FishyTune</string>
     <string name="settings_trim_lyrics_summary">Els espais abans del primer caràcter o després del final d\'una línia de lletra poden tenir valor artístic. Si no hi esteu d\'acord, podeu activar aquest commutador per a eliminar aquests espais automàticament.</string>
     <string name="cannot_play_file">Aquest fitxer no es pot reproduir</string>
     <string name="settings_lyrics_no_animation">Desactiva les animacions</string>
@@ -376,9 +376,9 @@
     <string name="spk_encoding_mpegh_sub_bl_l4">MPEG-H línea base perfil L4</string>
     <string name="spk_encoding_aac_adts_eld">AAC-ELD en ADTS</string>
     <string name="spk_encoding_mat_2_1">Dolby MAT 2.1</string>
-    <string name="gramophone_crashed_explainer2">El Fishy Tune ha fallat :(\n\nEnvieu-me un informe d\'error per tal que els problemes que han portat a aquesta fallada es puguin solucionar!\n\nAmb les situacions tan úniques com la música, sense la vostra ajuda, és probable que aquest error <b>NO</b> es pugui corregir!</string>
+    <string name="gramophone_crashed_explainer2">El FishyTune ha fallat :(\n\nEnvieu-me un informe d\'error per tal que els problemes que han portat a aquesta fallada es puguin solucionar!\n\nAmb les situacions tan úniques com la música, sense la vostra ajuda, és probable que aquest error <b>NO</b> es pugui corregir!</string>
     <string name="crash_report">Informe de fallada</string>
-    <string name="what_were_you_doing">Què fèieu al Fishy Tune quan va passar aquesta fallada? Afegiu tants detalls com sigui possible per a augmentar les possibilitats que jo pugui solucionar el problema.\n\nTingueu en compte que es prefereix l\'anglès als informes d\'errors, però intentaré utilitzar la traducció automàtica si envieu informes d\'errors en un altre idioma.</string>
+    <string name="what_were_you_doing">Què fèieu al FishyTune quan va passar aquesta fallada? Afegiu tants detalls com sigui possible per a augmentar les possibilitats que jo pugui solucionar el problema.\n\nTingueu en compte que es prefereix l\'anglès als informes d\'errors, però intentaré utilitzar la traducció automàtica si envieu informes d\'errors en un altre idioma.</string>
     <string name="email_clipboard">S\'ha copiat l\'adreça de correu electrònic i el text al porta-retalls</string>
     <string name="settings_export_logs">Exporta els registres de l\'aplicació</string>
     <string name="settings_audio_quality_info">Informació de la qualitat de l\'àudio</string>

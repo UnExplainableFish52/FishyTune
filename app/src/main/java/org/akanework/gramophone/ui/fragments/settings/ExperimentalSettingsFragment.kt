@@ -83,7 +83,7 @@ class ExperimentalSettingsFragment : BasePreferenceFragment() {
                 withContext(Dispatchers.Main) {
                     val sendIntent = Intent().apply {
                         action = Intent.ACTION_SEND
-                        putExtra(Intent.EXTRA_TITLE, "Fishy Tune Logs")
+                        putExtra(Intent.EXTRA_TITLE, "FishyTune Logs")
                         putExtra(
                             Intent.EXTRA_STREAM,
                             FileProvider.getUriForFile(

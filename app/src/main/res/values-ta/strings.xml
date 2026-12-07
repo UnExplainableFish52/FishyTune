@@ -267,7 +267,7 @@
     <string name="device_type_line_digital">டிசிட்டல் வரி</string>
     <string name="device_type_ble_speaker">ஊடலை லு ச்பீக்கர்</string>
     <string name="device_type_ble_broadcast">ஊடலை லே ஒளிபரப்பு</string>
-    <string name="open_in_gramophone">Fishy Tune இல் திறக்கவும்</string>
+    <string name="open_in_gramophone">FishyTune இல் திறக்கவும்</string>
     <string name="settings_trim_lyrics_summary">முதல் எழுத்துக்கு முன் அல்லது பாடல் வரியின் முடிவிற்குப் பின் உள்ள இடைவெளிகள் கலை மதிப்பைக் கொண்டிருக்கலாம். நீங்கள் உடன்படவில்லை என்றால், இந்த இடங்களை தானாக அகற்ற, இந்த நிலைமாற்றத்தை இயக்கலாம்.</string>
     <string name="cannot_play_file">இந்த கோப்பை இயக்க முடியாது</string>
     <string name="settings_lyrics_no_animation">அனிமேசன்களை முடக்கு</string>

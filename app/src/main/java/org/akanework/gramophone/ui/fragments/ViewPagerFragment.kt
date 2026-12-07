@@ -39,6 +39,7 @@ import com.google.android.material.appbar.AppBarLayout
 import com.google.android.material.appbar.MaterialToolbar
 import com.google.android.material.button.MaterialButton
 import com.google.android.material.color.MaterialColors
+import com.google.android.material.floatingactionbutton.FloatingActionButton
 import com.google.android.material.snackbar.Snackbar
 import com.google.android.material.tabs.TabLayout
 import com.google.android.material.tabs.TabLayoutMediator
@@ -51,11 +52,13 @@ import org.akanework.gramophone.logic.clone
 import org.akanework.gramophone.logic.enableEdgeToEdgePaddingListener
 import org.akanework.gramophone.logic.gramophoneApplication
 import org.akanework.gramophone.logic.needsManualSnackBarInset
+import org.akanework.gramophone.logic.playQueueShuffled
 import org.akanework.gramophone.logic.updateMargin
 import org.akanework.gramophone.logic.setMediaItemsWithTitle
 import org.akanework.gramophone.ui.MainActivity
 import org.akanework.gramophone.ui.adapters.ViewPager2Adapter
 import org.akanework.gramophone.ui.components.PlayerBottomSheet
+import org.akanework.gramophone.ui.components.bindShuffleButton
 import org.akanework.gramophone.ui.fragments.settings.MainSettingsActivity
 
 /**
@@ -84,8 +87,19 @@ class ViewPagerFragment : BaseFragment(true) {
         val setupTitle = rootView.findViewById<TextView>(R.id.library_setup_title)
         val setupMessage = rootView.findViewById<TextView>(R.id.library_setup_message)
         val setupButton = rootView.findViewById<MaterialButton>(R.id.library_setup_button)
+        val shuffleButton = rootView.findViewById<FloatingActionButton>(R.id.floating_shuffle)
         val topAppBar = rootView.findViewById<MaterialToolbar>(R.id.topAppBar)
         viewPager2 = rootView.findViewById(R.id.fragment_viewpager)
+
+        shuffleButton.bindShuffleButton(activity, R.string.shuffle_queue)
+        shuffleButton.setOnClickListener {
+            val player = activity.getPlayer() ?: return@setOnClickListener
+            if (player.mediaItemCount == 0) {
+                Toast.makeText(requireContext(), R.string.shuffle_empty_queue, Toast.LENGTH_SHORT).show()
+            } else {
+                player.playQueueShuffled()
+            }
+        }
 
         appBarLayout = rootView.findViewById(R.id.appbarlayout)
         appBarLayout.enableEdgeToEdgePaddingListener()
@@ -225,6 +239,7 @@ class ViewPagerFragment : BaseFragment(true) {
             }.collect { (hasFolders, granted) ->
                 val showLibrary = hasFolders && granted
                 librarySetup.visibility = if (showLibrary) View.GONE else View.VISIBLE
+                shuffleButton.visibility = if (showLibrary) View.VISIBLE else View.GONE
                 viewPager2.visibility = if (showLibrary) View.VISIBLE else View.INVISIBLE
                 tabLayout.visibility = if (showLibrary && adapter.itemCount > 1) View.VISIBLE else View.GONE
                 topAppBar.menu.findItem(R.id.search).isEnabled = showLibrary

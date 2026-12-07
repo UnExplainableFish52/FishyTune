@@ -256,10 +256,9 @@ class GramophonePlaybackService : MediaLibraryService(), MediaSessionService.Lis
     private var timerDuration: Long? = null
         set(value) {
             field = value
+            handler.removeCallbacks(timer)
             if (value != null && value > 0) {
                 handler.postDelayed(timer, value - SystemClock.elapsedRealtime())
-            } else {
-                handler.removeCallbacks(timer)
             }
             mediaSession!!.broadcastCustomCommand(
                 SessionCommand(SERVICE_TIMER_CHANGED, Bundle.EMPTY),
@@ -989,6 +988,7 @@ class GramophonePlaybackService : MediaLibraryService(), MediaSessionService.Lis
                     val duration = customCommand.customExtras.getInt("duration")
                     val pauseOnEnd = customCommand.customExtras.getBoolean("pauseOnEnd")
                     if (duration > 0) {
+                        endedWorkaroundPlayer!!.exoPlayer.pauseAtEndOfMediaItems = false
                         timerPauseOnEnd = pauseOnEnd
                         timerDuration = SystemClock.elapsedRealtime() + duration
                     } else {

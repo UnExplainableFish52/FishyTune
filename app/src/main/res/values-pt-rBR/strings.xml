@@ -273,7 +273,7 @@
     <string name="mix_port_flag_fast">Rápido</string>
     <string name="mix_port_flag_unknown">Desconhecido</string>
     <string name="spk_encoding_pcm_32bit_big_endian">32-bit (int) PCM (big endian)</string>
-    <string name="gramophone_crashed_explainer2">O Fishy Tune crashou :(\n\nEnvie-me um relatório de erro para que problemas como o que levou a esse crash possam ser corrigidos!\n\nCada situação é tão única quanto música e, sem sua ajuda, é provável que esse bug <b>NÃO</b> seja corrigido!</string>
+    <string name="gramophone_crashed_explainer2">O FishyTune crashou :(\n\nEnvie-me um relatório de erro para que problemas como o que levou a esse crash possam ser corrigidos!\n\nCada situação é tão única quanto música e, sem sua ajuda, é provável que esse bug <b>NÃO</b> seja corrigido!</string>
     <string name="spk_encoding_amr_wb_plus">AMR-WB+</string>
     <string name="mix_port_flag_raw">Bruto</string>
     <string name="audio_not_initialized">O sistema de reprodução de áudio não foi inicializado. Tente reproduzir algo!</string>
@@ -283,7 +283,7 @@
     <string name="spk_encoding_amr_wb">AMR-WB</string>
     <string name="mix_port_flag_sync">Sincronizar</string>
     <string name="mix_port_flag_bit_perfect">Bit perfect</string>
-    <string name="what_were_you_doing">O que você estava fazendo no Fishy Tune quando esse crash ocorreu? Adicione o máximo de detalhes possível para aumentar as chances de eu conseguir corrigir o problema.\n\nObserve que o inglês é o idioma preferencial para relatórios de bugs, mas tentarei traduzir se você enviar relatórios em outro idioma.</string>
+    <string name="what_were_you_doing">O que você estava fazendo no FishyTune quando esse crash ocorreu? Adicione o máximo de detalhes possível para aumentar as chances de eu conseguir corrigir o problema.\n\nObserve que o inglês é o idioma preferencial para relatórios de bugs, mas tentarei traduzir se você enviar relatórios em outro idioma.</string>
     <string name="device_type_hdmi_earc">Canal de retorno de áudio aprimorado HDMI</string>
     <string name="mix_port_flag_spatializer">Espacializador</string>
     <string name="mix_port_flag_ultrasound">Ultrasound</string>
@@ -310,7 +310,7 @@
     <string name="device_type_hearing_aid">Aparelho auditivo</string>
     <string name="device_type_dock_digital">Dock Digital</string>
     <string name="device_type_dock_analog">Dock Analógico</string>
-    <string name="open_in_gramophone">Abrir no Fishy Tune</string>
+    <string name="open_in_gramophone">Abrir no FishyTune</string>
     <string name="settings_lyrics_no_animation_summary">Remover todas animações de transição de letras</string>
     <string name="oh_no">Oh não!</string>
     <string name="send_email">Enviar email</string>

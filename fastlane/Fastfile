@@ -53,7 +53,7 @@ platform :android do
     set_github_release(
       repository_name: "UnExplainableFish52/FishyTune",
       api_token: File.read("creds.txt"), # make sure it has no newline :D has to contain personal access token
-      name: "Fishy Tune #{version}",
+      name: "FishyTune #{version}",
       tag_name: version, # must be version name for F-Droid
       is_draft: true,
       description: changelog,

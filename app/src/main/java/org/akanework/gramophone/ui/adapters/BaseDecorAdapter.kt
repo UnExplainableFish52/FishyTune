@@ -22,7 +22,9 @@ import android.view.MenuItem
 import android.view.View
 import android.view.ViewGroup
 import android.widget.TextView
+import androidx.annotation.StringRes
 import androidx.appcompat.widget.PopupMenu
+import androidx.appcompat.widget.TooltipCompat
 import androidx.core.content.edit
 import androidx.core.content.pm.ShortcutManagerCompat
 import androidx.media3.common.Player.REPEAT_MODE_OFF
@@ -252,6 +254,7 @@ open class BaseDecorAdapter<T : AdapterFragment.BaseInterface<*>>(
     }
 
     override fun onViewRecycled(holder: ViewHolder) {
+        holder.clearAddAction()
         holder.sortButton.setOnClickListener(null)
         holder.playAll.setOnClickListener(null)
         holder.shuffleAll.setOnClickListener(null)
@@ -306,12 +309,26 @@ open class BaseDecorAdapter<T : AdapterFragment.BaseInterface<*>>(
         view: View,
     ) : RecyclerView.ViewHolder(view) {
         val sortButton: MaterialButton = view.findViewById(R.id.sort)
-        val createPlaylist: MaterialButton = view.findViewById(R.id.create_playlist)
+        private val addButton: MaterialButton = view.findViewById(R.id.add_item)
         val playAll: MaterialButton = view.findViewById(R.id.play_all)
         val shuffleAll: MaterialButton = view.findViewById(R.id.shuffle_all)
         val jumpUp: MaterialButton = view.findViewById(R.id.jumpUp)
         val jumpDown: MaterialButton = view.findViewById(R.id.jumpDown)
         val counter: TextView = view.findViewById(R.id.song_counter)
+
+        fun bindAddAction(@StringRes title: Int, action: () -> Unit) {
+            val label = addButton.context.getText(title)
+            addButton.contentDescription = label
+            TooltipCompat.setTooltipText(addButton, label)
+            addButton.setOnClickListener { action() }
+            addButton.visibility = View.VISIBLE
+        }
+
+        fun clearAddAction() {
+            addButton.visibility = View.GONE
+            addButton.setOnClickListener(null)
+            TooltipCompat.setTooltipText(addButton, null)
+        }
     }
 
     fun updateSongCounter() {

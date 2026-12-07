@@ -25,7 +25,7 @@ If applicable, add screenshots to help explain your problem.
 **Smartphone (please complete the following information):**
  - Android device:
  - Android version:
- - Fishy Tune version:
+ - FishyTune version:
 
 **Additional context**
 Add any other context about the problem here.

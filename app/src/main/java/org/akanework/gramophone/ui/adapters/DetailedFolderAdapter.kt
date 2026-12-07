@@ -157,8 +157,12 @@ class DetailedFolderAdapter(
     private var scope: CoroutineScope? = null
     private val folderPopAdapter: FolderPopAdapter = FolderPopAdapter(this)
     private val folderAdapter: FolderListAdapter = FolderListAdapter(mainActivity, this)
-    private val decorAdapter =
-        BaseDecorAdapter<DetailedFolderAdapter>(this, R.plurals.folders_plural)
+    private val decorAdapter = object : BaseDecorAdapter<DetailedFolderAdapter>(this, R.plurals.folders_plural) {
+        override fun onBindViewHolder(holder: ViewHolder, position: Int) {
+            super.onBindViewHolder(holder, position)
+            if (!isDetailed) holder.bindAddAction(R.string.add_music_folder, mainActivity::chooseMusicFolder)
+        }
+    }
     private val songAdapter: SongAdapter =
         SongAdapter(fragment, qTitle, dataFlow.map { it.songList }, folder = true).apply {
             onFullyDrawnListener = { reportFullyDrawn() }

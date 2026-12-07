@@ -269,7 +269,7 @@
     <string name="bitrate_format">%1$d kbps</string>
     <string name="bitrate_unknown">میزان بیت نامعلوم</string>
     <string name="delete_really">آیا واقعا می‌خواهید «%s» را پاک کنید؟ این کنش بازگشت ناپذیر است.</string>
-    <string name="open_in_gramophone">باز کردن در Fishy Tune</string>
+    <string name="open_in_gramophone">باز کردن در FishyTune</string>
     <string name="settings_lyrics_no_animation">از کار انداختن انیمیشن‌ها</string>
     <string name="settings_lyrics_no_animation_summary">از کار انداختن همۀ انیمیشن‌های تغییر خط ترانه</string>
     <string name="cannot_play_file">نمی‌توان این پرونده را پخش کرد</string>
